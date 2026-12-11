@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ao8 Puzzle イメチェン ― ウィザードがイタズラした思い出の絵をもとに戻して！</title>
+  <meta name="description" content="『Apex of 8』の世界の、旅や仲間との思い出の1枚に、ウィザードがこっそりイタズラ。少しずつ変わっていく3箇所を、制限時間のうちに見つけるパズル。16テーマ・128枚のイラスト。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ao8 Puzzle イメチェン ― ウィザードがイタズラした思い出の絵をもとに戻して！">
+  <meta property="og:description" content="旅や仲間との思い出の1枚に、ウィザードがこっそりイタズラ。少しずつ変わっていく絵からイタズラされた3箇所を見つけるパズル。">
+  <meta property="og:url" content="https://m-yokom.github.io/ao8imagechange/">
+  <!-- リンクカード用の画像（1200×630。タイトル画面の背景から切り出したもの） -->
+  <meta property="og:image" content="https://m-yokom.github.io/ao8imagechange/assets/img/ogp.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1B2133">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+  <script src="assets/stage/stage.js" defer></script>
+  <script src="assets/demo.js" defer></script>
+</head>
+<body class="lp">
+
+<!-- ヒーロー -->
+<header class="hero">
+  <img class="logo" src="assets/logo.png" alt="Ao8 Puzzle イメチェン">
+  <p class="catch"><span class="nb">旅や仲間との</span><span class="nb">思い出の絵に、</span><span class="nb">ウィザードが</span><span class="nb">こっそりイタズラを。</span><br><span class="nb">少しずつ</span><span class="nb">変わっていく絵からイタズラされた所を</span><span class="nb">見つけよう！</span></p>
+  <div class="store-buttons">
+    <a class="btn" data-store="ios">App Storeでダウンロード</a>
+  </div>
+</header>
+
+<div class="key-visual">
+  <p class="lead">『Apex of 8』での思い出の絵が、時間とともに少しずつイメチェンしていきます。<br/>じっと見つめて、変わっていく3箇所を制限時間のうちに見つけ出すパズルです。</p>
+</div>
+
+<!-- 遊び方（体験版） -->
+<section id="play">
+  <div class="wrap">
+    <p class="eyebrow">遊び方</p>
+    <h2>ここで、遊んでみよう</h2>
+    <div class="play">
+      <!-- assets/demo.js が中身を作る。アプリと同じルール・同じ絵（1-1「旅立ちの朝」） -->
+      <div class="game" id="game"></div>
+      <div>
+        <ol class="rule-list">
+          <li data-rule="1"><b>絵が、少しずつ変わっていく</b><span>最初の絵をよく覚えておきましょう。30秒かけて、3箇所がじわじわと変化していきます。</span></li>
+          <li data-rule="2"><b>変わった所を、ダブルタッチ</b><span>変化していると思った所を、すばやく2回タッチ。間違えるとハートが1つ減り、変化が5秒ぶん戻ります。</span></li>
+          <li data-rule="3"><b>3箇所すべて見つけたらクリア</b><span>ハートは3つ。時間切れでもハートを1つ使って、最初からもう一度。終わったら、変化前と変化後を切り替えて正解を確かめられます。</span></li>
+        </ol>
+        <p class="muted">大きく形が変わる所もあれば、色がほんの少し変わるだけの所も。クリアするたびにその絵の星が増え（1枚に3つまで）、星3つの絵はギャラリーに飾られます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 特徴 -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">特徴</p>
+    <h2>見ているだけでも楽しい、<br>イラストのためのパズル</h2>
+    <div class="points">
+      <div class="point">
+        <h3>16テーマ、128枚のイラスト</h3>
+        <p>1枚ごとに変化する所は9箇所。1回に3箇所ずつ、3回のクリアで9箇所すべてに出会えます。星を集めて、好きなテーマから開いていけます。</p>
+      </div>
+      <div class="point">
+        <h3>デイリーチャレンジ</h3>
+        <p>遊べる絵から10枚が続けて出題。1枚につき変化は1箇所、答えられるのは1回だけ。左右反転や、元に戻っていく絵も。</p>
+      </div>
+      <div class="point">
+        <h3>ヒントとギャラリー</h3>
+        <p>迷ったら、見つかっていない所が上下・左右のどちらにあるかを教えてくれるヒント。クリアした絵は、ギャラリーでゆっくり眺められます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- テーマ -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">『Apex of 8』の世界</p>
+    <h2>仲間との旅から、ギルドの日常、<br>そして「もしも」の世界まで</h2>
+    <p>『Apex of 8』の洗礼の旅の島をめぐる8つエリアでの旅に、バトル、季節の行事、冒険者ギルドの毎日。戦士たちが現代の暮らしを楽しむ「if の世界」など。</p>
+    <div class="themes">
+      <figure><img src="assets/img/theme_01.jpg" alt="" loading="lazy"><figcaption>旅：草原</figcaption></figure>
+      <figure><img src="assets/img/theme_02.jpg" alt="" loading="lazy"><figcaption>旅：森林</figcaption></figure>
+      <figure><img src="assets/img/theme_03.jpg" alt="" loading="lazy"><figcaption>旅：海岸</figcaption></figure>
+      <figure><img src="assets/img/theme_04.jpg" alt="" loading="lazy"><figcaption>旅：砂漠</figcaption></figure>
+      <figure><img src="assets/img/theme_05.jpg" alt="" loading="lazy"><figcaption>旅：廃村</figcaption></figure>
+      <figure><img src="assets/img/theme_06.jpg" alt="" loading="lazy"><figcaption>旅：遺跡</figcaption></figure>
+      <figure><img src="assets/img/theme_07.jpg" alt="" loading="lazy"><figcaption>旅：沼地</figcaption></figure>
+      <figure><img src="assets/img/theme_08.jpg" alt="" loading="lazy"><figcaption>旅：山岳</figcaption></figure>
+      <figure><img src="assets/img/theme_09.jpg" alt="" loading="lazy"><figcaption>バトル</figcaption></figure>
+      <figure><img src="assets/img/theme_10.jpg" alt="" loading="lazy"><figcaption>バトル以外</figcaption></figure>
+      <figure><img src="assets/img/theme_11.jpg" alt="" loading="lazy"><figcaption>季節</figcaption></figure>
+      <figure><img src="assets/img/theme_12.jpg" alt="" loading="lazy"><figcaption>ギルマス</figcaption></figure>
+      <figure><img src="assets/img/theme_13.jpg" alt="" loading="lazy"><figcaption>if の世界：生活</figcaption></figure>
+      <figure><img src="assets/img/theme_14.jpg" alt="" loading="lazy"><figcaption>if の世界：エンタメ</figcaption></figure>
+      <figure><img src="assets/img/theme_15.jpg" alt="" loading="lazy"><figcaption>if の世界：スポーツ</figcaption></figure>
+      <figure><img src="assets/img/theme_16.jpg" alt="" loading="lazy"><figcaption>if の世界：おでかけ</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Apex of 8 との連携 -->
+<section id="ao8">
+  <div class="wrap">
+    <p class="eyebrow">Apex of 8 と連携</p>
+    <h2>パズルIQが、<br>戦士たちの力になる</h2>
+    <p class="goal">目指せ、パズルIQ 120</p>
+    <p>パズルIQを、同じiPhoneに入れた育成シミュレーションRPG『Apex of 8』に連携できます。もちろん、このアプリだけでも最後まで楽しめます。</p>
+    <!-- 【要確認】Ao8 側の対応（Ao8 のアップデート）と報酬の内容が決まったら、文言を見直す（docs/linkage.md） -->
+    <p class="muted">※ 連携には、連携に対応した版の『Apex of 8』が必要です。対応の時期は、このページなどでお知らせします。</p>
+    <a class="ao8-card" href="https://m-yokom.github.io/ao8/">
+      <img class="ao8-kv" src="assets/img/ao8_key_visual.jpg" alt="Apex of 8 のキービジュアル" loading="lazy">
+      <div class="ao8-body">
+        <img class="ao8-logo" src="assets/img/ao8_logo.png" alt="Apex of 8">
+        <p>8種族×8クラスの戦士候補を育て上げ、頂点を目指す育成シミュレーションRPG。</p>
+      </div>
+    </a>
+    <div class="store-buttons ao8-buttons">
+      <a class="btn secondary" href="https://m-yokom.github.io/ao8/">Apex of 8 公式サイト</a>
+      <a class="btn" data-store="ao8" href="https://apps.apple.com/jp/app/id6827018106" target="_blank" rel="noopener">App Store で見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- シリーズ作品（Ao8 Puzzle - Line）。画像は ../ao8pline/public_site/ao8line/assets/ からコピー（2026-12-06） -->
+<section id="ao8line">
+  <div class="wrap">
+    <p class="eyebrow">Ao8 Puzzle シリーズ</p>
+    <h2>線でつなぐだけの、<br>ひらめきパズルも</h2>
+    <p>同じ『Apex of 8』の世界の、もうひとつのパズル。指でなぞって同じ色の端点をつなぎ、すべてのマスを埋めたら完成です。8つのマップ・240問に、毎日の「今日のパズル」と2つのチャレンジ。こちらも、パズルIQを『Apex of 8』に連携できます。</p>
+    <a class="ao8-card" href="https://m-yokom.github.io/ao8line/">
+      <img class="ao8-kv" src="assets/img/ao8line_key_visual.jpg" alt="Apex of 8 の仲間たちが、線をつなぐパズルの完成を喜んでいるイラスト" loading="lazy">
+      <div class="ao8-body">
+        <img class="ao8-logo" src="assets/img/ao8line_logo.png" alt="Ao8 Puzzle - Line">
+        <p>線でつなぐだけ、ひらめきパズル。5×5から20×20まで、時間制限なくじっくり挑戦。</p>
+      </div>
+    </a>
+    <div class="store-buttons ao8-buttons">
+      <a class="btn secondary" href="https://m-yokom.github.io/ao8line/">Ao8 Puzzle - Line 公式サイト</a>
+      <a class="btn" href="https://apps.apple.com/jp/app/id6835279551" target="_blank" rel="noopener">App Store で見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- 最後の導線 -->
+<section class="cta">
+  <div class="wrap">
+    <p class="catch">その絵、さっきと同じですか？</p>
+    <p class="muted">基本無料（広告あり）。広告を消す買い切りの購入もあります。</p>
+    <div class="store-buttons">
+      <a class="btn" data-store="ios">App Storeでダウンロード</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="footer-links">
+    <a href="legal/terms.html">利用規約</a>
+    <a href="legal/privacy.html">プライバシーポリシー</a>
+    <a href="legal/tokushoho.html">特定商取引法に基づく表記</a>
+    <a href="legal/contact.html">お問い合わせ</a>
+  </p>
+  <p class="notice">Apple、Appleのロゴは、米国およびその他の国におけるApple Inc.の商標です。App Storeは、Apple Inc.のサービスマークです。</p>
+  <p>&copy; 2026 myoko</p>
+</footer>
+</body>
+</html>
