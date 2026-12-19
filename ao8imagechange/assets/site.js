@@ -2,11 +2,11 @@
 //
 // Ao8 Line の public_site/ao8line/assets/site.js（../ao8pline/）が元。
 //
-// APP_STORE_URL は App Store Connect で登録した本作の Apple ID のページ（Apple ID 6845915707。2026-12-11 登録）。
+// APP_STORE_URL は App Store Connect で登録した本作の Apple ID のページ（Apple ID 6845914404。2026-12-11 登録）。
 // 配信前はストアのページが開けないので、RELEASED が false の間は「近日配信」と表示する。
-// 【要記入】配信開始に合わせて RELEASED を true にする。
-const RELEASED = false;
-const APP_STORE_URL = RELEASED ? 'https://apps.apple.com/jp/app/id6845915707' : '';
+// 2026-12-19 配信開始に合わせて RELEASED を true にした。
+const RELEASED = true;
+const APP_STORE_URL = RELEASED ? 'https://apps.apple.com/jp/app/id6845914404' : '';
 
 // Apex of 8（連携先）の App Store のページ
 const AO8_APP_STORE_URL = 'https://apps.apple.com/jp/app/id6827018106';
